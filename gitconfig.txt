@@ -1,0 +1,2 @@
+git config --global user.name Edervidal
+git config --global user.email ederluizvidal@gmail.com
